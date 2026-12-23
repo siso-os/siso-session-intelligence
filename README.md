@@ -28,6 +28,23 @@ normalizes the provider envelope, redacts sensitive material before persistence,
 classifies useful moments into durable dimensions, scores importance, and exposes
 local recall. It is offline and dependency-free.
 
+<!-- siso-bigger:start siso-session-intelligence. Written by bigger.py from bigger.json in SISO's platform repo. Edit it there, not here. -->
+## The bigger picture
+
+<a href="https://www.sisolabs.space/ecosystem/zoom/#siso-session-intelligence"><picture><source media="(max-width: 600px)" srcset="https://www.sisolabs.space/ecosystem/zoom/siso-session-intelligence-phone.svg"><img src="https://www.sisolabs.space/ecosystem/zoom/siso-session-intelligence.svg" width="820" alt="A slow zoom out from Session Intelligence, to the part of SISO it belongs to, to all seven parts, to every kind of business."></picture></a>
+
+Agents are going to run a lot of the world's businesses. They'll need software that's right, tools they can trust, and somewhere to look things up. We build those parts, in the open where we can, and each one makes the others better. The aim: any business says how it works, and gets a system of its own.
+
+| | Session Intelligence |
+|---|---|
+| **Where it fits** | One of seven tools in Agent Kit, which makes the agents good. |
+| **Today** | Reads an agent's work log, takes out the private parts, and keeps the lessons where the next agent can find them. |
+| **At 100 times the size** | Thousands of agents finish their day, and by morning every one of them knows what the others found out. |
+| **The impossible job** | No agent ever starts from nothing again. |
+
+The last two rows are where we're heading, not what it does yet. [See how all the parts fit together](https://www.sisolabs.space/ecosystem/).
+<!-- siso-bigger:end -->
+
 ## Quick start
 
 ```sh
