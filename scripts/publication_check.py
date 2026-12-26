@@ -7,11 +7,11 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 EXCLUDED = {".git", "__pycache__"}
 FORBIDDEN_TEXT = (
-    "shaan" + "sisodia",
-    "tail100d11" + ".ts.net",
+    ".ts" + ".net",
     "SISO_Workspace/" + ".SystemDB",
     "OPENROUTER_" + "API_KEY=",
 )
+HOME = re.compile(r"[/-]Users[/-]")
 CREDENTIAL = re.compile(r"\b(?:sk|gh[opsu])[-_][A-Za-z0-9_-]{16,}\b")
 
 checked = 0
@@ -26,6 +26,8 @@ for path in ROOT.rglob("*"):
     for forbidden in FORBIDDEN_TEXT:
         if forbidden in text:
             raise SystemExit(f"publication check failed: {path.relative_to(ROOT)} contains forbidden private material")
+    if HOME.search(text):
+        raise SystemExit(f"publication check failed: {path.relative_to(ROOT)} contains a home path")
     if CREDENTIAL.search(text):
         raise SystemExit(f"publication check failed: {path.relative_to(ROOT)} contains a credential-shaped value")
 
